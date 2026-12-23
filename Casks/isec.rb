@@ -4,21 +4,21 @@ cask "isec" do
 
   on_macos do
     on_arm do
-      sha256 "22c47d7666a60a5a614baac01e1206734500cd0abfdd941ce836010c5351f4eb"
+      sha256 "22cdbc7e3a65b18ea2d6b6afbb4e4a47f0b78e276a928e11f1f108384f521e25"
       url "https://github.com/sunil-saini/isec/releases/download/v#{version}/isec_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "867906e88206d513aa895b9690c21df867791f98babd68460e32e445daf8be7c"
+      sha256 "0661bc09ffe3efcc78faf3dc93f925fa1ccf2675efba29d0067133174704b4e8"
       url "https://github.com/sunil-saini/isec/releases/download/v#{version}/isec_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "3f280d0ffd205b70338c9e765ac079a300cca2de0250a978454a576a48610648"
+      sha256 "1dfc7cc926fcf60f940dc61535eeccdec0494ecd383a7215cf6f390bb891d91a"
       url "https://github.com/sunil-saini/isec/releases/download/v#{version}/isec_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "301a8e2eef7ee2add0f825a6e0cb3af62e62290a89d6439290631dafc1b1a4b2"
+      sha256 "23e40a82aca97ef846db89dca135b76fd23644feeb3d9df90a2269a9dbdb03a8"
       url "https://github.com/sunil-saini/isec/releases/download/v#{version}/isec_linux_amd64.tar.gz"
     end
   end

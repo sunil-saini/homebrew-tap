@@ -4,21 +4,21 @@ cask "isec" do
 
   on_macos do
     on_arm do
-      sha256 "6c131367e6b14f2123d012655e5213f92c989dcb5c91711fe2aa02eef5409010"
+      sha256 "87e68eda57a54fa26b0a34cff2d144711c0c30bc950c7a70b54488b59565ce37"
       url "https://github.com/sunil-saini/isec/releases/download/v#{version}/isec_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "eb82c95c13203113bca2d2dc64e5ebddae2573dbee8486f6fa54ba2efd495b60"
+      sha256 "fde01cf1a1b1146f588abb3f3a9020bb2a477959bc9ce2b22915efc02b719c75"
       url "https://github.com/sunil-saini/isec/releases/download/v#{version}/isec_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "049e13cf3aa39ac9d77e3257bc41023ad2670cb26db93ce23c2fbc9266f4a9f1"
+      sha256 "4eafccbb8a2d5ecf654e74e6db7b85c722da4c978709ada88cde7d5d16459473"
       url "https://github.com/sunil-saini/isec/releases/download/v#{version}/isec_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "479f5784f63e0a774b517df6caecc6f7b80fd3a47990d645f033548154773ff9"
+      sha256 "7f075e5d8ba46230337b880179c26537d740bd55d2b81ed4964a6b42b261114c"
       url "https://github.com/sunil-saini/isec/releases/download/v#{version}/isec_linux_amd64.tar.gz"
     end
   end
@@ -45,7 +45,7 @@ cask "isec" do
     ]
 
   caveats <<~'EOS'
-    Add the fix skill to Claude Code, Codex and Antigravity:
+    Add the scan and fix skills to Claude Code, Codex and Antigravity:
       isec plugin install
     Before uninstalling isec, remove it again:
       isec plugin uninstall
